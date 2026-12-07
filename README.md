@@ -2,6 +2,8 @@
 
 This project replaces a shared root login with named, MFA-protected users who get least-privilege access by team, built with AWS IAM Identity Center and Terraform.
 
+Full write-up on Medium: [How I Replaced a Shared AWS Root Login With 11 Named Users, and What Broke](https://medium.com/@samiashafique/how-i-replaced-a-shared-aws-root-login-with-11-named-users-and-what-broke-9b26aab1a73e)
+
 ![After: named identities, least privilege, two accounts](docs/architecture_after.png)
 
 ## 1. The problem
